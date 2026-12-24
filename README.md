@@ -1,14 +1,7 @@
-# GRANULA
+# GRANULA — site
 
-A granular ambient synthesizer for the phone — record field sounds, granulate them, and play with
-a touch XY morph pad. Installable as a PWA, works offline.
-
-**Live:** https://granula.serezhaok.com
-
----
-
-© 2026 **Sergei Diuzhev** ([@serezhaOk](https://github.com/serezhaOk)). All rights reserved.
-
-This project is **proprietary** — see [LICENSE](LICENSE). The source is public for reference only.
-Copying, redistribution, hosting a copy, derivative works, and commercial use are not permitted
-without written permission.
+granula.serezhaok.com serves only a landing page and the legal pages
+(`/privacy/`, `/terms/`). The web app was retired on 2026-12-24; it is in this
+repository's history. GRANULA itself is an iPhone / iPad / Android app with no
+account. `sw.js` is a stub that removes the old web app's offline worker from
+browsers that still have it.
