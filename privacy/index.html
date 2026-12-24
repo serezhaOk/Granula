@@ -51,84 +51,100 @@
 <a class="mark" href="/">granula</a>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated 19 August 2026</p>
+<p class="updated">Last updated 24 December 2026</p>
 
 <p>GRANULA is an instrument. It records sound, granulates it and plays it back.
 This policy says what leaves your device when it does, and what happens to it
-afterwards. It covers the GRANULA iOS app and this web version, which share one
-account and one store.</p>
+afterwards. It covers the GRANULA apps for iPhone, iPad and Android, and,
+separately, the web version at this address.</p>
 
-<h2>What is collected</h2>
+<h2>The apps: no account</h2>
+<p>From version 2.1 the apps have no account and no sign-in. Your recordings and
+the audio you import are stored on your device and nowhere else. They are never
+uploaded, and we cannot see them. Recording, granulating and playing never need
+the network.</p>
+
+<h2>What the apps send</h2>
+<p>The apps send anonymous usage statistics, so we can see whether the
+instrument works for people and where it confuses them. That is the whole of
+it:</p>
 <ul>
-  <li><strong>Your email address</strong>, when you create an account. Signing
-      in with Apple gives us whichever address you chose to share, including a
-      relay address if you hid yours; Google or an email link gives us the
-      address you used.</li>
-  <li><strong>Your recordings and imported audio</strong>, with the name and
-      length of each, once you are signed in. These are the sounds you make or
-      bring in yourself.</li>
-  <li><strong>Your subscription status</strong>: whether an account is free or
-      subscribed, when its subscription runs to, and how many samples a free
-      account has used. Apple tells us that a purchase happened. Apple does not
-      pass on your payment details, and we never see them.</li>
+  <li><strong>A random identifier</strong> made on your device the first time
+      the app opens. It is not your Apple or Google account, not your
+      advertising identifier, and not connected to your name or email, which we
+      never have. Deleting the app deletes it.</li>
+  <li><strong>A few named events</strong>: the app was opened; the first-run
+      tour was started, skipped or finished; a sample or a take was recorded;
+      the purchase screen was shown; a purchase was started, completed,
+      cancelled, failed or restored. Events carry no audio and no file names.</li>
+  <li><strong>The context of the event</strong>: the platform (iPhone or
+      Android), the app and system versions, and the language setting.</li>
 </ul>
-
-<p>That is the whole list. There is no analytics package, no advertising, no
-third-party trackers, no location, no contacts, no identifiers collected for
-tracking, and no profile built about you.</p>
+<p>These go to our own database at Supabase, and nowhere else: there is no
+third-party analytics package in the apps, no advertising, no tracking across
+other companies' apps or websites, no location, no contacts and no profile
+built about you.</p>
+<p>The app also asks Apple or Google, on your device, whether you own GRANULA
+Full. We are not told the answer beyond the purchase events above, and we never
+see your payment details.</p>
 
 <h2>The microphone</h2>
 <p>The microphone is opened only to record, and only while a recording is
-running. Nothing is captured in the background, and what it hears is never sent
-anywhere unless you keep the take — at which point it becomes one of your
-samples and is treated as one.</p>
+running. Nothing is captured in the background, and what it hears stays on your
+device: if you keep the take, it becomes one of your samples and is stored there.</p>
 
-<h2>Where it is kept</h2>
+<h2>The web version</h2>
+<p>The web version at this address is a separate thing, and it still has
+accounts. If you use it:</p>
 <ul>
-  <li><strong>On your device.</strong> Every sample is written locally first and
-      the instrument plays from that copy. Recording, granulating and playing
-      never need the network.</li>
-  <li><strong>Supabase</strong> holds the account: your email address, the index
-      of your recordings, and your subscription row. Access is scoped to the
-      account — the database will not return another account's rows.</li>
-  <li><strong>Cloudflare R2</strong> holds the audio itself, in a folder derived
-      from your account identifier. A request can name a recording but never a
-      user, so there is none it can make that reaches somebody else's audio.</li>
-  <li><strong>Apple</strong> takes the payment and tells our server the purchase
-      is real, so a subscription is verified rather than taken on the app's
-      word.</li>
+  <li><strong>Your email address</strong> is collected when you create an
+      account. Signing in with Apple gives us whichever address you chose to
+      share, including a relay address; Google or an email link gives us the
+      address you used.</li>
+  <li><strong>Your recordings and imported audio</strong>, with the name and
+      length of each, are stored once you are signed in. The index is held at
+      Supabase, and the audio itself at Cloudflare R2 in a folder derived from
+      your account identifier.</li>
+  <li><strong>Google Analytics</strong> measures visits to the web version
+      (pages, device and browser type, approximate region). It is not used by
+      the apps.</li>
 </ul>
+<p>These providers run in regions that may be outside your own country. Nothing
+is sold, rented or shared for advertising, and nothing is used to train
+anything.</p>
 
-<p>Those providers run in regions that may be outside your own country.</p>
-
-<h2>What it is used for</h2>
-<p>To sign you in, to keep your samples where you left them, to move them
-between your devices, and to know whether the account is subscribed. Nothing is
-sold, rented or shared for advertising, and nothing is used to train anything.</p>
+<h2>Earlier versions of the apps</h2>
+<p>Versions of the apps before 2.1 offered an optional account (Apple, Google or
+an email link) that synced your recordings between devices. If you made one, the
+account, the index of your recordings, the stored audio and your subscription
+record are still held at Supabase and Cloudflare R2 until they are deleted. The
+current apps do not read, write or show any of it. To have it deleted, see
+below.</p>
 
 <h2>Deleting things</h2>
 <ul>
-  <li><strong>A sample:</strong> open the sample list, tap ··· beside it and
-      delete. It goes from the device and from the account.</li>
-  <li><strong>The account and everything in it:</strong> write to
-      <a href="mailto:serezhaok@gmail.com?subject=Delete%20my%20account">serezhaok@gmail.com</a>
+  <li><strong>On the device:</strong> a sample is deleted from the sample list
+      (tap &middot;&middot;&middot; beside it); deleting the app removes
+      everything the app stored, including the anonymous identifier.</li>
+  <li><strong>An old or web account and everything in it:</strong> write to
+      <a href="mailto:serezhaok@gmail.com?subject=Delete%20my%20GRANULA%20account">serezhaok@gmail.com</a>
       from the address you signed in with. The account, the index and the stored
       audio are deleted within 30 days, and the mail is answered when it is
       done.</li>
+  <li><strong>The anonymous statistics</strong> cannot be tied to a person, so
+      there is nothing to look up. If you want the identifier on your phone
+      gone, delete the app.</li>
 </ul>
 
-<p>Signing out leaves samples on the device but hides them: a recording belongs
-to the account that made it, and another account signing in on the same device
-does not see it.</p>
-
 <h2>How long it is kept</h2>
-<p>Samples stay until you delete them or delete the account. Subscription
-records are kept while the subscription is live, and afterwards for as long as
-Apple's own records and tax rules require.</p>
+<p>Samples on your device stay until you delete them. Web and old-account data
+stays until you delete it or ask us to. Anonymous statistics are kept as long
+as they are useful for improving the app. Purchase records are kept by Apple and
+Google for as long as their own records and tax rules require.</p>
 
 <h2>Children</h2>
-<p>GRANULA is not directed at children under 13, and accounts are not knowingly
-created for them.</p>
+<p>GRANULA is not directed at children under 13, and we do not knowingly collect
+data from them.</p>
 
 <h2>Your rights</h2>
 <p>You may ask for a copy of what is held about you, ask for it to be corrected,
